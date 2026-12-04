@@ -1,7 +1,7 @@
 {
   "league": {
     "name": "Survivor 51 Fantasy League",
-    "updatedLabel": "Updated through Episode 10 · Thu Nov 26",
+    "updatedLabel": "Updated through Episode 11 · Thu Dec 3",
     "postedEpisodes": [
       1,
       2,
@@ -12,7 +12,8 @@
       7,
       8,
       9,
-      10
+      10,
+      11
     ],
     "pendingEpisode": null,
     "merged": false,
@@ -134,7 +135,8 @@
       "occupation": "Head of HR",
       "pick": 4,
       "draftedBy": "alex",
-      "photoUrl": "/headshots/cristian.jpg"
+      "photoUrl": "/headshots/cristian.jpg",
+      "votedOutEp": 11
     },
     {
       "id": "jelly",
@@ -2821,6 +2823,165 @@
           "castawayId": "carter",
           "ruleId": "out-holding",
           "label": "Voted Out With an Idol",
+          "points": 10
+        },
+        {
+          "castawayId": "eric",
+          "ruleId": "survived",
+          "label": "Survived the Week",
+          "points": 3
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "sourceImage": "https://assets.globaltv.com/wp-content/uploads/2026/12/03144243/survivor-51-episode-11-points.jpg",
+      "statedTotals": {
+        "thienan": 8,
+        "cristian": 40,
+        "devin": 18,
+        "eric": 13,
+        "jelly": 18,
+        "mike": 3,
+        "sharonda": 53
+      },
+      "events": [
+        {
+          "castawayId": "thienan",
+          "ruleId": "cries",
+          "label": "Cried on Camera",
+          "points": 5
+        },
+        {
+          "castawayId": "thienan",
+          "ruleId": "survived",
+          "label": "Survived the Week",
+          "points": 3
+        },
+        {
+          "castawayId": "cristian",
+          "ruleId": "find-idol",
+          "label": "Got an Idol",
+          "points": 10
+        },
+        {
+          "castawayId": "cristian",
+          "ruleId": "blindside",
+          "label": "Torch Snuffed Due to Blindside",
+          "points": 10
+        },
+        {
+          "castawayId": "cristian",
+          "ruleId": "out-holding",
+          "label": "Voted Out With an Idol",
+          "points": 10
+        },
+        {
+          "castawayId": "cristian",
+          "ruleId": "cries",
+          "label": "Cried on Camera",
+          "points": 5
+        },
+        {
+          "castawayId": "cristian",
+          "ruleId": "hug-jeff",
+          "label": "Hugged Jeff",
+          "points": 5
+        },
+        {
+          "castawayId": "jelly",
+          "ruleId": "chosen-reward",
+          "label": "Chosen for Reward",
+          "points": 5
+        },
+        {
+          "castawayId": "jelly",
+          "ruleId": "advantage",
+          "label": "Got an Advantage",
+          "points": 5
+        },
+        {
+          "castawayId": "jelly",
+          "ruleId": "advantage",
+          "label": "Used an Advantage at Tribal",
+          "points": 5
+        },
+        {
+          "castawayId": "jelly",
+          "ruleId": "survived",
+          "label": "Survived the Week",
+          "points": 3
+        },
+        {
+          "castawayId": "sharonda",
+          "ruleId": "journey",
+          "label": "Chosen to Go on a Journey",
+          "points": 10
+        },
+        {
+          "castawayId": "sharonda",
+          "ruleId": "cries",
+          "label": "Cried on Camera",
+          "points": 5
+        },
+        {
+          "castawayId": "sharonda",
+          "ruleId": "advantage",
+          "label": "Got an Advantage",
+          "points": 5
+        },
+        {
+          "castawayId": "sharonda",
+          "ruleId": "ind-immunity",
+          "label": "Won Individual Immunity",
+          "points": 15
+        },
+        {
+          "castawayId": "sharonda",
+          "ruleId": "ind-reward",
+          "label": "Won Individual Reward",
+          "points": 10
+        },
+        {
+          "castawayId": "sharonda",
+          "ruleId": "advantage",
+          "label": "Used an Advantage at Tribal",
+          "points": 5
+        },
+        {
+          "castawayId": "sharonda",
+          "ruleId": "survived",
+          "label": "Survived the Week",
+          "points": 3
+        },
+        {
+          "castawayId": "mike",
+          "ruleId": "survived",
+          "label": "Survived the Week",
+          "points": 3
+        },
+        {
+          "castawayId": "devin",
+          "ruleId": "seafood",
+          "label": "Caught Seafood",
+          "points": 10
+        },
+        {
+          "castawayId": "devin",
+          "ruleId": "chosen-reward",
+          "label": "Chosen for Reward",
+          "points": 5
+        },
+        {
+          "castawayId": "devin",
+          "ruleId": "survived",
+          "label": "Survived the Week",
+          "points": 3
+        },
+        {
+          "castawayId": "eric",
+          "ruleId": "shot-dark",
+          "label": "Played His Shot in the Dark",
           "points": 10
         },
         {
