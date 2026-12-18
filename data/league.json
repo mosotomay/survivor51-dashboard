@@ -1,7 +1,7 @@
 {
   "league": {
     "name": "Survivor 51 Fantasy League",
-    "updatedLabel": "Updated through Episode 12 · Thu Dec 10",
+    "updatedLabel": "Updated through Episode 13 · Thu Dec 17",
     "postedEpisodes": [
       1,
       2,
@@ -14,7 +14,8 @@
       9,
       10,
       11,
-      12
+      12,
+      13
     ],
     "pendingEpisode": null,
     "merged": false,
@@ -150,7 +151,8 @@
       "occupation": "Sociology professor",
       "pick": 5,
       "draftedBy": "jill",
-      "photoUrl": "/headshots/jelly.jpg"
+      "photoUrl": "/headshots/jelly.jpg",
+      "votedOutEp": 13
     },
     {
       "id": "sharonda",
@@ -200,7 +202,8 @@
       "occupation": "Baseball executive",
       "pick": 9,
       "draftedBy": "cody",
-      "photoUrl": "/headshots/mike.jpg"
+      "photoUrl": "/headshots/mike.jpg",
+      "votedOutEp": 13
     },
     {
       "id": "devin",
@@ -3095,6 +3098,139 @@
           "ruleId": "cries",
           "label": "Cried on Camera",
           "points": 5
+        },
+        {
+          "castawayId": "eric",
+          "ruleId": "survived",
+          "label": "Survived the Week",
+          "points": 3
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "sourceImage": "https://assets.globaltv.com/wp-content/uploads/2026/12/17142111/survivor-51-episode-13-points.jpg",
+      "statedTotals": {
+        "devin": 43,
+        "eric": 48,
+        "jelly": 15,
+        "mike": 20,
+        "sharonda": 63
+      },
+      "events": [
+        {
+          "castawayId": "jelly",
+          "ruleId": "cries",
+          "label": "Cried on Camera",
+          "points": 5
+        },
+        {
+          "castawayId": "jelly",
+          "ruleId": "chosen-reward",
+          "label": "Chosen for Reward",
+          "points": 5
+        },
+        {
+          "castawayId": "jelly",
+          "ruleId": "hug-jeff",
+          "label": "Hugged Jeff",
+          "points": 5
+        },
+        {
+          "castawayId": "sharonda",
+          "ruleId": "cries",
+          "label": "Cried on Camera",
+          "points": 5
+        },
+        {
+          "castawayId": "sharonda",
+          "ruleId": "ind-immunity",
+          "label": "Won Individual Immunity",
+          "points": 15
+        },
+        {
+          "castawayId": "sharonda",
+          "ruleId": "ind-reward",
+          "label": "Won Individual Reward",
+          "points": 10
+        },
+        {
+          "castawayId": "sharonda",
+          "ruleId": "winner",
+          "label": "Came in First Place",
+          "points": 30
+        },
+        {
+          "castawayId": "sharonda",
+          "ruleId": "survived",
+          "label": "Survived the Week",
+          "points": 3
+        },
+        {
+          "castawayId": "mike",
+          "ruleId": "curse",
+          "label": "Said a Curse Word",
+          "points": 5
+        },
+        {
+          "castawayId": "mike",
+          "ruleId": "hug-jeff",
+          "label": "Hugged Jeff",
+          "points": 5
+        },
+        {
+          "castawayId": "mike",
+          "ruleId": "unanimous",
+          "label": "Voted Out Unanimously",
+          "points": 10
+        },
+        {
+          "castawayId": "devin",
+          "ruleId": "cries",
+          "label": "Cried on Camera",
+          "points": 5
+        },
+        {
+          "castawayId": "devin",
+          "ruleId": "fire-making",
+          "label": "Won a Fire-Making Challenge",
+          "points": 15
+        },
+        {
+          "castawayId": "devin",
+          "ruleId": "place-2nd",
+          "label": "Came in Second Place",
+          "points": 20
+        },
+        {
+          "castawayId": "devin",
+          "ruleId": "survived",
+          "label": "Survived the Week",
+          "points": 3
+        },
+        {
+          "castawayId": "eric",
+          "ruleId": "cries",
+          "label": "Cried on Camera",
+          "points": 5
+        },
+        {
+          "castawayId": "eric",
+          "ruleId": "ind-immunity",
+          "label": "Won Individual Immunity",
+          "points": 15
+        },
+        {
+          "castawayId": "eric",
+          "ruleId": "curse",
+          "label": "Said a Curse Word",
+          "points": 5
+        },
+        {
+          "castawayId": "eric",
+          "ruleId": "place-2nd",
+          "label": "Came in Second Place",
+          "points": 20
         },
         {
           "castawayId": "eric",
